@@ -1,0 +1,12 @@
+{
+  "tool_id": "gemello",
+  "title": "Gemello Digitale",
+  "subtitle": "Il tuo biografo personale, in locale",
+  "icon": "🪞",
+  "verb": "apri",
+  "keywords": ["gemello", "gemello digitale", "biografo", "specchio", "chi sono"],
+  "version": "1.0.0",
+  "author": "Matteo Anelli",
+  "description": "Biografo conversazionale che costruisce e interroga il tuo Gemello Digitale (gemello_identita.json) usando il modello locale di AURA. Due modalita': BIOGRAFO (raccoglie e approfondisce) e SPECCHIO (risponde a domande su di te). Con una piccola patch al core, AURA legge il ritratto distillato per capirti meglio.",
+  "aura_compatible": "0.8+"
+}
